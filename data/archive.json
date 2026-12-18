@@ -10119,7 +10119,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-11-04T11:56:56+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "d4099047f70ecc07605e79c8": {
     "id": "d4099047f70ecc07605e79c8",
@@ -11365,7 +11365,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-11-08T20:42:04+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "affa728c49d593da9ff8f3f3": {
     "id": "affa728c49d593da9ff8f3f3",
@@ -13189,7 +13189,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-11-15T21:23:56+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "cef4ad8b7056638336bd0859": {
     "id": "cef4ad8b7056638336bd0859",
@@ -14294,7 +14294,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-11-19T12:42:16+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "acd652dba3852620a03362d1": {
     "id": "acd652dba3852620a03362d1",
@@ -17171,7 +17171,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-11-29T23:09:54+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "f3b63d6ddeeade17c24af3ed": {
     "id": "f3b63d6ddeeade17c24af3ed",
@@ -17511,7 +17511,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-01T06:47:56+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "0581f016319868f24c3a3f0d": {
     "id": "0581f016319868f24c3a3f0d",
@@ -18033,7 +18033,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-03T12:38:19+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "51a590a9563718d16556f5f9": {
     "id": "51a590a9563718d16556f5f9",
@@ -18483,7 +18483,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-04T09:44:06+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "f84f9ff9afb89f29758c8e78": {
     "id": "f84f9ff9afb89f29758c8e78",
@@ -18644,7 +18644,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-04T18:59:51+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "1006359b98a2b9c378e93638": {
     "id": "1006359b98a2b9c378e93638",
@@ -19245,7 +19245,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-07T13:46:15+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "fd940a52a7381bba8cb0bafa": {
     "id": "fd940a52a7381bba8cb0bafa",
@@ -19265,7 +19265,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-07T13:46:15+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "a50e440231bebb781e62008a": {
     "id": "a50e440231bebb781e62008a",
@@ -19469,7 +19469,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-08T05:24:11+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "a34572b013ac01e1e523b14d": {
     "id": "a34572b013ac01e1e523b14d",
@@ -19646,7 +19646,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-08T09:36:41+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "d7048819f51ccae21fa13a0f": {
     "id": "d7048819f51ccae21fa13a0f",
@@ -19666,7 +19666,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-08T09:36:41+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "481d9d024f5dd4dce84649d9": {
     "id": "481d9d024f5dd4dce84649d9",
@@ -20031,7 +20031,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-09T17:47:32+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "2455132f3710eed9b6a0f17b": {
     "id": "2455132f3710eed9b6a0f17b",
@@ -20051,7 +20051,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-09T17:47:32+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "62b7e58caa409c768bc749fb": {
     "id": "62b7e58caa409c768bc749fb",
@@ -20069,7 +20069,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-09T17:47:32+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "04d9497db1c7ff78f2465c60": {
     "id": "04d9497db1c7ff78f2465c60",
@@ -20090,7 +20090,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-09T17:47:32+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "736882381ad49e68d38812f2": {
     "id": "736882381ad49e68d38812f2",
@@ -20110,7 +20110,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-09T17:47:32+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "352d2758ea0af25fbf504905": {
     "id": "352d2758ea0af25fbf504905",
@@ -20213,7 +20213,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-09T17:47:32+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "a7e178be492e01a0b7b118e4": {
     "id": "a7e178be492e01a0b7b118e4",
@@ -20234,7 +20234,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-09T17:47:32+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "44a41370af9db21661c95f6d": {
     "id": "44a41370af9db21661c95f6d",
@@ -20556,7 +20556,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "6ee687b4067ad24dff3b4062": {
     "id": "6ee687b4067ad24dff3b4062",
@@ -20576,7 +20576,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "e82885e55dc8340d6035c556": {
     "id": "e82885e55dc8340d6035c556",
@@ -20596,7 +20596,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "338416f60b273c42c8a63ce5": {
     "id": "338416f60b273c42c8a63ce5",
@@ -20616,7 +20616,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "1e25ed67dbc350708e117aad": {
     "id": "1e25ed67dbc350708e117aad",
@@ -20634,7 +20634,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "267a48a6efb48ddfde00b7f7": {
     "id": "267a48a6efb48ddfde00b7f7",
@@ -20654,7 +20654,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "72c4e04fce2067c77b6b2a45": {
     "id": "72c4e04fce2067c77b6b2a45",
@@ -20675,7 +20675,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "93291a5e4ace24544dd098c5": {
     "id": "93291a5e4ace24544dd098c5",
@@ -20695,7 +20695,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "fc5d3b26d8d5266a8ce007c6": {
     "id": "fc5d3b26d8d5266a8ce007c6",
@@ -20715,7 +20715,7 @@
     "description_origin": null,
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "1f1f2bf5aeeb89d77e1b98c6": {
     "id": "1f1f2bf5aeeb89d77e1b98c6",
@@ -20733,7 +20733,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "6479bc53303d4fb163355bf3": {
     "id": "6479bc53303d4fb163355bf3",
@@ -20758,7 +20758,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "6bdabd7770c4eb38a83851f2": {
     "id": "6bdabd7770c4eb38a83851f2",
@@ -20778,7 +20778,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-10T10:40:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "1e867fac0999f7a74724c953": {
     "id": "1e867fac0999f7a74724c953",
@@ -21120,7 +21120,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-11T08:37:19+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "1e2dca223df19b7b40a2ea3a": {
     "id": "1e2dca223df19b7b40a2ea3a",
@@ -21140,7 +21140,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-11T08:37:19+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "ca4e1f85f744b516316dc042": {
     "id": "ca4e1f85f744b516316dc042",
@@ -21161,7 +21161,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-11T08:37:19+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "7ffbe7d4844adf88f5ee62b1": {
     "id": "7ffbe7d4844adf88f5ee62b1",
@@ -21179,7 +21179,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-11T08:37:19+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "2ebcff66b7f65e2704ce5bd2": {
     "id": "2ebcff66b7f65e2704ce5bd2",
@@ -21199,7 +21199,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-11T08:37:19+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "7136116ba15bdc81130325c0": {
     "id": "7136116ba15bdc81130325c0",
@@ -21219,7 +21219,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-11T08:37:19+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "db5915440b1bb9005f680b08": {
     "id": "db5915440b1bb9005f680b08",
@@ -21237,7 +21237,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-11T08:37:19+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "9341f68ca1fe35b7c64b96ce": {
     "id": "9341f68ca1fe35b7c64b96ce",
@@ -21257,7 +21257,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-11T08:37:19+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "6e8083539b81c61d9d720ae7": {
     "id": "6e8083539b81c61d9d720ae7",
@@ -21360,7 +21360,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-12T03:29:53+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "601232aea8f336042ba889f2": {
     "id": "601232aea8f336042ba889f2",
@@ -21378,7 +21378,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-12T03:29:53+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "dae5509e6cefce12f93317bd": {
     "id": "dae5509e6cefce12f93317bd",
@@ -21398,7 +21398,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-12T03:29:53+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "af6ddd1b923c1ae5438a1756": {
     "id": "af6ddd1b923c1ae5438a1756",
@@ -21419,7 +21419,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-12T03:29:53+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "1571a6a319b6e457f74fda4c": {
     "id": "1571a6a319b6e457f74fda4c",
@@ -21439,7 +21439,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-12T03:29:53+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "3157432ad3307c667077d01a": {
     "id": "3157432ad3307c667077d01a",
@@ -21459,7 +21459,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-12T03:29:53+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "56431e851a4634aa30351c35": {
     "id": "56431e851a4634aa30351c35",
@@ -21661,7 +21661,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-14T01:55:52+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "8d30d94853eb720d3765b471": {
     "id": "8d30d94853eb720d3765b471",
@@ -21681,7 +21681,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-14T01:55:52+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "b73f131192e6652da014a2ad": {
     "id": "b73f131192e6652da014a2ad",
@@ -21699,7 +21699,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-14T01:55:52+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "43a88db968de7b142b558ac1": {
     "id": "43a88db968de7b142b558ac1",
@@ -21719,7 +21719,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-14T01:55:52+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "72241cfc261a04565aeb9e84": {
     "id": "72241cfc261a04565aeb9e84",
@@ -21737,7 +21737,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-14T01:55:52+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "1a115b7babc8be25b887c96d": {
     "id": "1a115b7babc8be25b887c96d",
@@ -21959,7 +21959,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-14T20:19:42+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "acf6baa51bbfd0dc740b5d1e": {
     "id": "acf6baa51bbfd0dc740b5d1e",
@@ -22142,7 +22142,7 @@
     "description_origin": null,
     "verification": "rss_notice",
     "first_seen_at": "2026-12-15T16:26:20+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "c4f489a4d3315c95520d604f": {
     "id": "c4f489a4d3315c95520d604f",
@@ -22162,7 +22162,7 @@
     "description_origin": null,
     "verification": "rss_notice",
     "first_seen_at": "2026-12-15T16:26:20+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "dc40c87d934e61fb02c8d0c4": {
     "id": "dc40c87d934e61fb02c8d0c4",
@@ -22182,7 +22182,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-15T16:26:20+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "5698b781438a46421a6e997a": {
     "id": "5698b781438a46421a6e997a",
@@ -22202,7 +22202,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-15T16:26:20+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "70875ace629b8fab40becdd2": {
     "id": "70875ace629b8fab40becdd2",
@@ -22222,7 +22222,7 @@
     "description_origin": null,
     "verification": "rss_notice",
     "first_seen_at": "2026-12-15T16:26:20+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "ef12a04dd793daae58bf86ea": {
     "id": "ef12a04dd793daae58bf86ea",
@@ -22242,7 +22242,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-15T16:26:20+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "35bc0a4eed698cca31d55b41": {
     "id": "35bc0a4eed698cca31d55b41",
@@ -22262,7 +22262,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-15T16:26:20+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "48f2e779fbd3b291360d4809": {
     "id": "48f2e779fbd3b291360d4809",
@@ -22402,7 +22402,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-16T10:30:10+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "2dddaa59643914c1bb37a143": {
     "id": "2dddaa59643914c1bb37a143",
@@ -22423,7 +22423,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-16T23:38:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "521d05e6f7746f5c744fcd75": {
     "id": "521d05e6f7746f5c744fcd75",
@@ -22443,7 +22443,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-16T23:38:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "44d8ee315d8c0611af859dc4": {
     "id": "44d8ee315d8c0611af859dc4",
@@ -22464,7 +22464,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-16T23:38:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "b86b403045ae6d4de94e52d3": {
     "id": "b86b403045ae6d4de94e52d3",
@@ -22484,7 +22484,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-16T23:38:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "aa9f26028028c5816e415232": {
     "id": "aa9f26028028c5816e415232",
@@ -22527,7 +22527,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-16T23:38:27+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "dc0262fbf46ded76eaed2607": {
     "id": "dc0262fbf46ded76eaed2607",
@@ -22567,7 +22567,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "81c9cdb97f031f127272b26a": {
     "id": "81c9cdb97f031f127272b26a",
@@ -22585,7 +22585,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "9aeb5507b22ef77fd973f0f9": {
     "id": "9aeb5507b22ef77fd973f0f9",
@@ -22605,7 +22605,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "cf8113a4e7c77836c3bd1fbe": {
     "id": "cf8113a4e7c77836c3bd1fbe",
@@ -22625,7 +22625,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "21989ac82a3aafcc82b771c2": {
     "id": "21989ac82a3aafcc82b771c2",
@@ -22645,7 +22645,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "aaf4eb2a9d75d018a0f73607": {
     "id": "aaf4eb2a9d75d018a0f73607",
@@ -22665,7 +22665,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "19a94baa47cef9def29a383d": {
     "id": "19a94baa47cef9def29a383d",
@@ -22685,7 +22685,7 @@
     "description_origin": null,
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "5d5b9bb26fe144eb5c00ceb8": {
     "id": "5d5b9bb26fe144eb5c00ceb8",
@@ -22705,7 +22705,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "776d6be43ceaa6cf953651bf": {
     "id": "776d6be43ceaa6cf953651bf",
@@ -22725,7 +22725,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "487a867eb77e9626970944b8": {
     "id": "487a867eb77e9626970944b8",
@@ -22745,7 +22745,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "9ecedd9a69a34ceb0dab9a31": {
     "id": "9ecedd9a69a34ceb0dab9a31",
@@ -22765,7 +22765,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "87f75139cba606b8dc6d6a9a": {
     "id": "87f75139cba606b8dc6d6a9a",
@@ -22785,7 +22785,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T10:53:12+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "5105c9ca065638025ee2f826": {
     "id": "5105c9ca065638025ee2f826",
@@ -22825,7 +22825,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T20:45:00+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "546aaa83fbc69e5df16e6876": {
     "id": "546aaa83fbc69e5df16e6876",
@@ -22865,7 +22865,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T20:45:00+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "6e9b3508094c814d1b47745c": {
     "id": "6e9b3508094c814d1b47745c",
@@ -22886,7 +22886,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T20:45:00+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "079f329789ea69b606361d75": {
     "id": "079f329789ea69b606361d75",
@@ -22906,7 +22906,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T20:45:00+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "3cb7752d06dca634025d78cb": {
     "id": "3cb7752d06dca634025d78cb",
@@ -22926,7 +22926,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T20:45:00+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "fed5e0fd5e9877a0a625304d": {
     "id": "fed5e0fd5e9877a0a625304d",
@@ -22951,7 +22951,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-17T20:45:00+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "0ea1ce1bd4444502b881f866": {
     "id": "0ea1ce1bd4444502b881f866",
@@ -23012,7 +23012,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-18T10:38:35+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "0e5d39e0965abc0035c37b23": {
     "id": "0e5d39e0965abc0035c37b23",
@@ -23032,7 +23032,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-18T10:38:35+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "a1490d7164339f1f735284db": {
     "id": "a1490d7164339f1f735284db",
@@ -23052,7 +23052,7 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-18T10:38:35+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   },
   "76d1ed0b7daa02c9f78a644b": {
     "id": "76d1ed0b7daa02c9f78a644b",
@@ -23072,6 +23072,228 @@
     "description_origin": "rss",
     "verification": "rss_notice",
     "first_seen_at": "2026-12-18T10:38:35+01:00",
-    "last_seen_at": "2026-12-18T10:38:35+01:00"
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
+  },
+  "17772f5b4a340d425f6ea608": {
+    "id": "17772f5b4a340d425f6ea608",
+    "title": "Bassin d’Arcachon : à l’approche des fêtes, les commerçants du marché municipal de La Teste-de-Buch se tiennent prêts",
+    "url": "https://www.sudouest.fr/gironde/la-teste-de-buch/bassin-d-arcachon-a-l-approche-des-fetes-les-commercants-du-marche-municipal-de-la-teste-de-buch-se-tiennent-prets-31965100.php",
+    "source_id": "sud-ouest",
+    "source_name": "Sud Ouest",
+    "published_at": "2026-12-18T19:30:00+01:00",
+    "modified_at": null,
+    "publication_date": "2026-12-18",
+    "theme": "vie-locale",
+    "places": [
+      "Arcachon",
+      "La Teste-de-Buch"
+    ],
+    "topic_id": null,
+    "description": "Au marché couvert de La Teste-de-Buch, les commerçants attendent de pied ferme ces deux semaines fatidiques des fêtes de fin d’année",
+    "description_origin": "rss",
+    "verification": "rss_notice",
+    "first_seen_at": "2026-12-18T20:46:20+01:00",
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
+  },
+  "77f2d73ef6584b2d16c18974": {
+    "id": "77f2d73ef6584b2d16c18974",
+    "title": "À Andernos-les-Bains, la révision des taux d’imposition n’est pas envisagée… mais pas exclue",
+    "url": "https://www.sudouest.fr/gironde/arcachon/a-andernos-les-bains-la-revision-des-taux-d-imposition-n-est-pas-envisagee-mais-pas-exclue-31957287.php",
+    "source_id": "sud-ouest",
+    "source_name": "Sud Ouest",
+    "published_at": "2026-12-18T19:22:00+01:00",
+    "modified_at": null,
+    "publication_date": "2026-12-18",
+    "theme": "reconstruction-vie-publique",
+    "places": [
+      "Andernos-les-Bains"
+    ],
+    "topic_id": null,
+    "description": "Il a été question de fiscalité et des travaux en cours à Andernos lors du conseil municipal du 14 décembre dernier. On y a appris que le chantier de la jetée respecte le calendrier",
+    "description_origin": "rss",
+    "verification": "rss_notice",
+    "first_seen_at": "2026-12-18T20:46:20+01:00",
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
+  },
+  "5e9d8f7c317917857ddd1326": {
+    "id": "5e9d8f7c317917857ddd1326",
+    "title": "Le XV de France pourrait venir en stage sur le bassin d’Arcachon, fin janvier, pour préparer le tournoi des VI nations",
+    "url": "https://www.sudouest.fr/sport/rugby/le-xv-de-france-pourrait-venir-en-stage-sur-le-bassin-d-arcachon-fin-janvier-pour-preparer-le-tournoi-des-vi-nations-31969107.php",
+    "source_id": "sud-ouest",
+    "source_name": "Sud Ouest",
+    "published_at": "2026-12-18T17:45:09+01:00",
+    "modified_at": null,
+    "publication_date": "2026-12-18",
+    "theme": "associations-sport",
+    "places": [
+      "Arcachon",
+      "La Teste-de-Buch"
+    ],
+    "topic_id": null,
+    "description": "Des représentants de la Fédération française de rugby ont visité les installations du club de rugby de La Teste-de-Buch et d’Arcachon pour organiser un stage de préparation du XV de France avant le Tournoi",
+    "description_origin": "rss",
+    "verification": "rss_notice",
+    "first_seen_at": "2026-12-18T20:46:20+01:00",
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
+  },
+  "7d2c8ca53496c49971ec714f": {
+    "id": "7d2c8ca53496c49971ec714f",
+    "title": "Bassin d’Arcachon : à Audenge, le centre de soins a accueilli des milliers d’animaux éprouvés par les tempêtes, les canicules et l’incendie",
+    "url": "https://www.sudouest.fr/gironde/audenge/bassin-d-arcachon-a-audenge-le-centre-de-soins-a-accueilli-des-milliers-d-animaux-eprouves-par-les-tempetes-les-canicules-et-l-incendie-31953839.php",
+    "source_id": "sud-ouest",
+    "source_name": "Sud Ouest",
+    "published_at": "2026-12-18T13:40:00+01:00",
+    "modified_at": null,
+    "publication_date": "2026-12-18",
+    "theme": "environnement",
+    "places": [
+      "Arcachon",
+      "Audenge"
+    ],
+    "topic_id": null,
+    "description": "L’année 2026 a été compliquée pour les animaux sauvages. Entre les fortes chaleurs, les tempêtes et les incendies, de nombreux animaux ont eu besoin d’aide",
+    "description_origin": "rss",
+    "verification": "rss_notice",
+    "first_seen_at": "2026-12-18T20:46:20+01:00",
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
+  },
+  "b38f8519f77ed404ae1004b9": {
+    "id": "b38f8519f77ed404ae1004b9",
+    "title": "Bassin d’Arcachon : un point de deal démantelé à Audenge, quatre personnes en plaider-coupable, un Porsche Cayenne saisi",
+    "url": "https://www.sudouest.fr/gironde/audenge/bassin-d-arcachon-un-point-de-deal-demantele-a-audenge-quatre-personnes-en-plaider-coupable-un-porsche-cayenne-saisi-31965312.php",
+    "source_id": "sud-ouest",
+    "source_name": "Sud Ouest",
+    "published_at": "2026-12-18T12:30:00+01:00",
+    "modified_at": null,
+    "publication_date": "2026-12-18",
+    "theme": "vie-locale",
+    "places": [
+      "Arcachon",
+      "Audenge"
+    ],
+    "topic_id": null,
+    "description": "Un point de deal a été démantelé le 14 décembre par les gendarmes de la compagnie d’Arcachon. Les quatre personnes interpellées ont opté pour une procédure de plaider-coupable",
+    "description_origin": "rss",
+    "verification": "rss_notice",
+    "first_seen_at": "2026-12-18T20:46:20+01:00",
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
+  },
+  "0d1de4105adf50d12ef6c9a6": {
+    "id": "0d1de4105adf50d12ef6c9a6",
+    "title": "« Nul n’est censé ignorer la loi » : le maire de La Teste-de-Buch défend l’intérêt de plans de gestion en forêt usagère",
+    "url": "https://www.ladepechedubassin.fr/gironde/la-teste-de-buch/nul-n-est-cense-ignorer-la-loi-le-maire-de-la-teste-de-buch-defend-l-interet-de-plans-de-gestion-en-foret-usagere-31938505.php",
+    "source_id": "depeche-bassin",
+    "source_name": "La Dépêche du Bassin",
+    "published_at": "2026-12-18T08:57:33+01:00",
+    "modified_at": null,
+    "publication_date": "2026-12-18",
+    "theme": "environnement",
+    "places": [
+      "La Teste-de-Buch"
+    ],
+    "topic_id": null,
+    "description": "Faut-il encadrer l’avenir des parcelles en forêt usagère par des plans simples de gestion associant propriétaires, collectivités et instances forestières, ou laisser jouer la régénération naturelle sous",
+    "description_origin": "rss",
+    "verification": "rss_notice",
+    "first_seen_at": "2026-12-18T20:46:20+01:00",
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
+  },
+  "e55a653df38c36e5ff590ff1": {
+    "id": "e55a653df38c36e5ff590ff1",
+    "title": "Golf sur le pare-feu de Claouey : le maire de Lège-Cap-Ferret n’exclut pas une consultation de la population",
+    "url": "https://www.ladepechedubassin.fr/gironde/lege-cap-ferret/golf-sur-le-pare-feu-de-claouey-le-maire-de-lege-cap-ferret-n-exclut-pas-une-consultation-de-la-population-31962985.php",
+    "source_id": "depeche-bassin",
+    "source_name": "La Dépêche du Bassin",
+    "published_at": "2026-12-17T23:29:01+01:00",
+    "modified_at": null,
+    "publication_date": "2026-12-17",
+    "theme": "justice-securite",
+    "places": [
+      "Lège-Cap Ferret"
+    ],
+    "topic_id": "pare-feu-cap-ferret",
+    "description": "Interrogé en conseil municipal sur l’hypothèse d’un golf sur le pare-feu 85, le maire Philippe de Gonneville pose ses conditions environnementales et n’écarte pas une consultation locale.",
+    "description_origin": "rss",
+    "verification": "rss_notice",
+    "first_seen_at": "2026-12-18T20:46:20+01:00",
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
+  },
+  "08b3d02357eca2e91950bbd4": {
+    "id": "08b3d02357eca2e91950bbd4",
+    "title": "Permis de construire, forêt et risques hivernaux : l’état des lieux post-incendie de Philippe de Gonneville à Lège-Cap-Ferret",
+    "url": "https://www.ladepechedubassin.fr/gironde/lege-cap-ferret/permis-de-construire-foret-et-risques-hivernaux-l-etat-des-lieux-post-incendie-de-philippe-de-gonneville-a-lege-cap-ferret-31962585.php",
+    "source_id": "depeche-bassin",
+    "source_name": "La Dépêche du Bassin",
+    "published_at": "2026-12-17T22:30:06+01:00",
+    "modified_at": null,
+    "publication_date": "2026-12-17",
+    "theme": "urbanisme",
+    "places": [
+      "Lège-Cap Ferret"
+    ],
+    "topic_id": null,
+    "description": "Relogement des 23 foyers, dons mobilisés, avancées sur les permis de construire, chantier forestier et vigilance hivernale face aux inondations : le maire Philippe de Gonneville a fait le point sur la",
+    "description_origin": "rss",
+    "verification": "rss_notice",
+    "first_seen_at": "2026-12-18T20:46:20+01:00",
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
+  },
+  "752688ff50ca2313a2531a9b": {
+    "id": "752688ff50ca2313a2531a9b",
+    "title": "Sous les arcades du marché de La Teste, Carita Avignon ouvre Côté Vintage et fait rimer seconde main avec luxe, pépites rares et engagement anti-fast fashion.",
+    "url": "https://www.ladepechedubassin.fr/auteurs/journalistes/fabienne-amozigh/sous-les-arcades-du-marche-de-la-teste-carita-avignon-ouvre-cote-vintage-et-fait-rimer-seconde-main-avec-luxe-pepites-rares-et-engagement-anti-fast-fashion-31931600.php",
+    "source_id": "depeche-bassin",
+    "source_name": "La Dépêche du Bassin",
+    "published_at": "2026-12-17T17:17:55+01:00",
+    "modified_at": null,
+    "publication_date": "2026-12-17",
+    "theme": "vie-locale",
+    "places": [
+      "La Teste-de-Buch"
+    ],
+    "topic_id": null,
+    "description": "Après plus de deux ans de ventes en ligne, Carita Avignon passe du virtuel à la boutique physique à La Teste-de-Buch. Dans un écrin épuré, elle propose des pièces de marque et d’anciennes maisons françaises",
+    "description_origin": "rss",
+    "verification": "rss_notice",
+    "first_seen_at": "2026-12-18T20:46:20+01:00",
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
+  },
+  "27b328477646bba9d036257a": {
+    "id": "27b328477646bba9d036257a",
+    "title": "Pêché sur le Bassin, l’escargot de mer veut se faire une place sur les plateaux de Noël !",
+    "url": "https://www.ladepechedubassin.fr/ostreiculture-peche/peche-sur-le-bassin-l-escargot-de-mer-veut-se-faire-une-place-sur-les-plateaux-de-noel-31866182.php",
+    "source_id": "depeche-bassin",
+    "source_name": "La Dépêche du Bassin",
+    "published_at": "2026-12-17T09:19:14+01:00",
+    "modified_at": null,
+    "publication_date": "2026-12-17",
+    "theme": "vie-locale",
+    "places": [],
+    "topic_id": null,
+    "description": "Hexaplex trunculus, rocher fascié, escargot de mer… on appelle ce coquillage de différentes manières. Mais s’il inquiète certains scientifiques par l’explosion de ses effectifs sur le Bassin, il est désormais",
+    "description_origin": "rss",
+    "verification": "rss_notice",
+    "first_seen_at": "2026-12-18T20:46:20+01:00",
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
+  },
+  "c212eebc5807999f5241e9a3": {
+    "id": "c212eebc5807999f5241e9a3",
+    "title": "Lège-Cap Ferret : les impôts augmentent de 6 % en 2027",
+    "url": "https://tvcapferret.com/lege-cap-ferret-les-impots-augmentent-de-6-en-2027/",
+    "source_id": "tvcapferret",
+    "source_name": "TVCapFerret",
+    "published_at": "2026-12-18T18:39:21+01:00",
+    "modified_at": null,
+    "publication_date": "2026-12-18",
+    "theme": "justice-securite",
+    "places": [
+      "Lège-Cap Ferret"
+    ],
+    "topic_id": "pare-feu-cap-ferret",
+    "description": "Réuni le 17 décembre 2026, le conseil municipal de Lège-Cap Ferret a voté une augmentation de 6 % des taux communaux pour 2027. Reconstruction après les incendies, fermeture de la mairie annexe de Claouey, logement, ostréiculture et projet de golf sur le pare-feu 85 ont également animé les débats. Retrouvez notre compte rendu par thème et le replay intégral de la séance. L’article Lège-Cap Ferret : les impôts augmentent de 6 % en 2027 est apparu…",
+    "description_origin": "rss",
+    "verification": "rss_notice",
+    "first_seen_at": "2026-12-18T20:46:20+01:00",
+    "last_seen_at": "2026-12-18T20:46:20+01:00"
   }
 }
